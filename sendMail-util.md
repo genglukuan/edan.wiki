@@ -1,4 +1,4 @@
-    
+```
 public class MailUtils
 {
   private static Logger logger = Logger.getLogger("mailUtils");
@@ -28,11 +28,9 @@ public class MailUtils
         InternetAddress toAddress = new InternetAddress(toMail);
         message.addRecipient(Message.RecipientType.TO, toAddress);
       }
-      
       message.setSentDate(Calendar.getInstance().getTime());
       message.setSubject(subject);
       message.setContent(messageText, messageType);
-      
       Transport transport = mailSession.getTransport("smtp");
       transport.connect(smtpHost, "发送给短信", fromUserPassword);
       Transport.send(message, message.getRecipients(Message.RecipientType.TO));
@@ -45,4 +43,4 @@ public class MailUtils
     return "200";
   }
 }
-...
+```
