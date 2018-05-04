@@ -12,11 +12,8 @@ public class MailUtils
       Properties props = new Properties();
       props.put("mail.smtp.host", smtpHost);
       props.put("mail.smtp.starttls.enable", "true");
-      
       props.put("mail.smtp.auth", "true");
-      
       Session mailSession = Session.getInstance(props, new MyAuthenticator(fromMail, fromUserPassword));
-      
       logger.info("编写消息from——to:" + fromMail + "——" + toMail);
       InternetAddress fromAddress = new InternetAddress(fromMail);
       MimeMessage message = new MimeMessage(mailSession);
