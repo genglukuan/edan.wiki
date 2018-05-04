@@ -1,4 +1,4 @@
-
+...
 public class MailUtils
 {
   private static Logger logger = Logger.getLogger("mailUtils");
@@ -45,3 +45,4 @@ public class MailUtils
     return "200";
   }
 }
+...
